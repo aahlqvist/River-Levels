@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>USGS 02233484 • Econlockhatchee River at Chuluota Water Level & Rate Dashboard</title>
+  <title>River Levels USGS 02233484 • Econlockhatchee River at Chuluota Water Level & Rate Dashboard</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="ian-2022-data.js"></script>
@@ -1397,7 +1397,7 @@
     function updateStationMetadataUI() {
       const station = STATIONS[currentStationId];
       if (!station) return;
-      document.title = `USGS ${station.id} • ${station.name} Water Level & Rate Dashboard`;
+      document.title = `River Levels USGS ${station.id} • ${station.name} Water Level & Rate Dashboard`;
       const subtitle = document.getElementById("headerSubtitle");
       if (subtitle) subtitle.textContent = `${station.name} • Parameter 00065 (Gage Height, ft)`;
       const mapLink = document.getElementById("stationMapLink");
